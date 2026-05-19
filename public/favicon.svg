@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bhaluwara">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16a34a"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <path d="M18 40c8-14 20-22 28-22-2 4-3 7-3 10 0 8 5 13 5 13-8 3-19 3-30-1z" fill="#ffffff" opacity="0.95"/>
+  <path d="M18 44c10 4 22 4 34 0" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="46" cy="18" r="5" fill="#ffffff" opacity="0.95"/>
+</svg>
